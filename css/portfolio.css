@@ -80,7 +80,7 @@ body::after {
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* Split text wrappers */
-.split-words .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: 0.08em; margin-bottom: -0.08em; }
+.split-words .w { display: inline-block; overflow: hidden; vertical-align: top; padding: .14em .12em .26em; margin: -.14em -.12em -.26em; }
 .split-words .w .wi { display: inline-block; will-change: transform; }
 .split-lines .l { display: block; overflow: hidden; }
 .split-lines .l .li { display: block; will-change: transform; }
@@ -102,8 +102,8 @@ body::after {
 .preloader__name {
   font-family: var(--font-display); font-size: clamp(2.6rem, 9vw, 8rem); line-height: 1; letter-spacing: -0.02em;
 }
-.preloader__name .l { display: block; overflow: hidden; }
-.preloader__name .li { display: block; transform: translateY(110%); }
+.preloader__name .l { display: block; overflow: hidden; padding: .12em .1em .24em; margin: -.12em -.1em -.24em; }
+.preloader__name .li { display: block; transform: translateY(150%); }
 .preloader__bottom { display: flex; justify-content: space-between; align-items: flex-end; }
 .preloader__count { font-family: var(--font-mono); font-size: clamp(2rem, 6vw, 4rem); line-height: 1; color: var(--ink); font-variant-numeric: tabular-nums; }
 .preloader__count sup { font-size: .4em; color: var(--muted); margin-left: 4px; }
@@ -229,9 +229,9 @@ body.menu-open .mobile-menu li:nth-child(7) a { transition-delay: .45s; }
   font-family: var(--font-display); font-weight: 400; line-height: 0.92; letter-spacing: -0.03em;
   font-size: clamp(3.6rem, 12.5vw, 11.5rem);
 }
-.hero__title .line { display: block; overflow: hidden; padding-bottom: .06em; margin-bottom: -.06em; }
+.hero__title .line { display: block; overflow: hidden; padding: .12em .1em .24em; margin: -.12em -.1em -.24em; }
 .hero__title .line > span { display: block; }
-.hero__title .line--2 { font-style: italic; color: var(--accent); padding-left: .08em; }
+.hero__title .line--2 { font-style: italic; color: var(--accent); padding-left: .18em; }
 .hero__desc { margin-top: 32px; max-width: 48ch; font-size: clamp(16px, 1.4vw, 19px); color: var(--ink-2); }
 .hero__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
 
