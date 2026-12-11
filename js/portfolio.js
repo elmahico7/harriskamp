@@ -146,7 +146,7 @@
     if (!motion) { staticState(); return; }
 
     var tl = gsap.timeline({ defaults: { ease: 'power4.out' } });
-    tl.from('[data-hero="line"]', { yPercent: 115, duration: 1.3, stagger: 0.14 }, 0);
+    tl.from('[data-hero="line"]', { yPercent: 150, duration: 1.3, stagger: 0.14 }, 0);
     if (heroPhoto) {
       gsap.set(heroPhoto, { clipPath: 'inset(100% 0% 0% 0% round 18px)' });
       tl.to(heroPhoto, { clipPath: 'inset(0% 0% 0% 0% round 18px)', duration: 1.5, ease: 'power4.inOut' }, 0.15)
@@ -166,7 +166,7 @@
     ptl.to('.preloader__name .li', { y: 0, duration: 1.1, stagger: 0.12, ease: 'power4.out' }, 0.1)
       .to(count, { v: 100, duration: 1.7, ease: 'power2.inOut', onUpdate: function () { if (countEl) countEl.textContent = Math.round(count.v); } }, 0)
       .to('#preLine', { scaleX: 1, duration: 1.7, ease: 'power2.inOut' }, 0)
-      .to('.preloader__name .li', { y: '-110%', duration: 0.7, stagger: 0.06, ease: 'power3.in' }, '+=0.15')
+      .to('.preloader__name .li', { y: '-150%', duration: 0.7, stagger: 0.06, ease: 'power3.in' }, '+=0.15')
       .to('.preloader__top, .preloader__bottom', { opacity: 0, duration: 0.4 }, '<')
       .to(preloader, { yPercent: -100, duration: 1, ease: 'power4.inOut', onStart: heroIntro }, '-=0.15');
   } else {
@@ -200,7 +200,7 @@
     $$('[data-split]').forEach(function (el) {
       wrapWords(el);
       gsap.from(el.querySelectorAll('.wi'), {
-        yPercent: 110, duration: 1.1, ease: 'power4.out', stagger: 0.035,
+        yPercent: 150, duration: 1.1, ease: 'power4.out', stagger: 0.035,
         scrollTrigger: { trigger: el, start: 'top 86%', once: true }
       });
     });
